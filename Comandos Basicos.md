@@ -80,3 +80,10 @@ para que pueda seleccionarse al ejecutar `git mergetool`.
 **Importante:** Recordad que normalmente no tendréis acceso a la rama `master` por lo
 que deberéis utilizar los *Pull-Request* en dicho caso.
 
+# ¿Dónde puedo encontrar más información?
+
+La web [git-scm](https://git-scm.com) dispone de mucho material de los todos los
+comandos de git e incluso dan de forma gratuita un libre de 500 páginas donde se
+describen más detalladamente y si mencionan algunas características interesantes
+de GitHub. El libro lo podéis encontrar [aquí](https://git-scm.com/book/en/v2).
+
