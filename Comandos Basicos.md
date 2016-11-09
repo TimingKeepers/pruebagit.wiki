@@ -58,3 +58,25 @@ opción `-b` la crea si no existe.
 
 `git checkout -b <nombre_nueva_rama>`
 
+## Fusionar e integrar cambios en la rama principal
+
+El comando `merge` se utiliza para fusionar los cambios de dos ramas. Si por
+ejemplo se quiere introducir los cambios de una rama de desarrollo en la `master`,
+se procederá de la siguiente forma.
+
+`git checkout master`
+`git merge <nombre_rama_desarrollo>`
+
+Si no hay conflictos se realizará la fusión inmediatamente y se podría hacer un
+`push` para actualizar el servidor. Por el contrario, si aparecen conflictos
+habrá que resolverlos o bien de forma manual o por medio de alguna herramienta.
+
+`git mergetool`
+
+Este comando automaticamente invoca a alguna aplicación que nos pueda asistir en el
+proceso de resolución de conflictos. Se aconseja instalar algún programa tipo `meld`
+para que pueda seleccionarse al ejecutar `git mergetool`.
+
+**Importante:** Recordad que normalmente no tendréis acceso a la rama `master` por lo
+que deberéis utilizar los *Pull-Request* en dicho caso.
+
