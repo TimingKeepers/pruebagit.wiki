@@ -1,0 +1,57 @@
+# Comandos básicos de git
+
+## Configurar identidad
+
+Para todos los repositorios:
+
+```git config --global user.name "<vuestro_nombre>"
+git config --global user.email "<vuestro_email>"```
+
+Si solo lo queréis aplicar al repositorio actual (debéis estar en la 
+misma carpeta o ejecutar `cd` para cambiaros a ella) quitadle `--global`.
+
+## Crear un repositorio vacio
+
+El comando `init` crea un repositorio vacio en la máquina local.
+
+`git init <nombre_repo>`
+
+## Clonar un repositorio
+
+El comando `clone` descarga un repositorio de un servidor a la máquina local.
+
+`git clone <url> <nombre_carpeta>`
+
+## Añadir cambios para commit posteriores
+
+El comando `add` añade los cambios de los ficheros especificados para ser
+considerados en el próximo commit.
+
+`git add <fichero_o_exp_regular>`
+
+## Ver el estado del repositorio
+
+Los comandos `status` y `log` permiten visualizar el estado de los diferentes
+ficheros (si están trackeados o no) y los commits del repositorio.
+
+```git status
+git log```
+
+## Hacer un commit
+
+Una vez incluídos los ficheros con el comando `add` se procederá a registrarlos
+a través de `commit`.
+
+`git commit -m "<mensaje_commit>"`
+
+**Consejo:** Si utilizáis la opción `-s` añadiréis vuestra firma al final del
+mensaje.
+
+## Cambiar y crear ramas
+
+El comando `checkout` nos permite cambiar a otra rama de desarrollo y con la
+opción `-b` la crea si no existe.
+
+```git checkout <nombre_rama>
+git checkout -b <nombre_nueva_rama>```
+
