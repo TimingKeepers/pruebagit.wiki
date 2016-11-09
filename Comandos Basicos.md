@@ -4,8 +4,9 @@
 
 Para todos los repositorios:
 
-```git config --global user.name "<vuestro_nombre>"
-git config --global user.email "<vuestro_email>"```
+`git config --global user.name "<vuestro_nombre>"`
+
+`git config --global user.email "<vuestro_email>"`
 
 Si solo lo queréis aplicar al repositorio actual (debéis estar en la 
 misma carpeta o ejecutar `cd` para cambiaros a ella) quitadle `--global`.
@@ -34,8 +35,9 @@ considerados en el próximo commit.
 Los comandos `status` y `log` permiten visualizar el estado de los diferentes
 ficheros (si están trackeados o no) y los commits del repositorio.
 
-```git status
-git log```
+`git status`
+
+`git log`
 
 ## Hacer un commit
 
@@ -52,6 +54,7 @@ mensaje.
 El comando `checkout` nos permite cambiar a otra rama de desarrollo y con la
 opción `-b` la crea si no existe.
 
-```git checkout <nombre_rama>
-git checkout -b <nombre_nueva_rama>```
+`git checkout <nombre_rama>`
+
+`git checkout -b <nombre_nueva_rama>`
 
