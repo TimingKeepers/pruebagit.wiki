@@ -17,6 +17,8 @@ encontrado, proponer o mejorar una característica.
 crear ramas personales de desarrollo para cada tarea y una vez concluida,
 realizar un **Pull-Request** para integrarlo en la rama principal. La convención
 para nombrar a las ramas de desarrollo es `<nombre_usuario>-<fecha_formato_ingles>-<decripcion_corta>`.
+Si alguna de las tres partes del nombre de la rama tiene más de una palabra usar
+el *guión bajo* simulando un espacio.
 En caso de solo tener acceso de lectura, utilizar un **Fork** y repetir la estrategia
 del **Pull-Request** pero con nuestra copia del repositorio.
 
