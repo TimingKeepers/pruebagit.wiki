@@ -7,14 +7,14 @@ adoptar cuando se trabaja colaborativamente en equipo:
 diferentes funcionalidades y qué es lo que hace cada una.
 
 - Ser consistente con el uso de los tabuladores o espacios. La política
-ha emplear debe ser establecida por los colaboradores de cada repositorio
+a emplear debe ser establecida por los colaboradores de cada repositorio
 ya que hay varias estrategias que se pueden utilizar.
 
-- Crear **Issues** para plantear dudas, registar un bug que se haya 
+- Crear **Issues** para plantear dudas, registrar un bug que se haya 
 encontrado, proponer o mejorar una característica.
 
 - En los repositorios donde tengamos permisos para escribir siempre 
-crear ramas personales de desarrollo para cada tarea y una vez concluída,
+crear ramas personales de desarrollo para cada tarea y una vez concluida,
 realizar un **Pull-Request** para integrarlo en la rama principal. La convención
 para nombrar a las ramas de desarrollo es `<nombre_usuario>-<fecha_formato_ingles>-<decripcion_corta>`.
 En caso de solo tener acceso de lectura, utilizar un **Fork** y repetir la estrategia

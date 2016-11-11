@@ -11,9 +11,9 @@ Para todos los repositorios:
 Si solo lo queréis aplicar al repositorio actual (debéis estar en la 
 misma carpeta o ejecutar `cd` para cambiaros a ella) quitadle `--global`.
 
-## Crear un repositorio vacio
+## Crear un repositorio vacío
 
-El comando `init` crea un repositorio vacio en la máquina local.
+El comando `init` crea un repositorio vacío en la máquina local.
 
 `git init <nombre_repo>`
 
@@ -41,7 +41,7 @@ ficheros (si están trackeados o no) y los commits del repositorio.
 
 ## Hacer un commit
 
-Una vez incluídos los ficheros con el comando `add` se procederá a registrarlos
+Una vez incluidos los ficheros con el comando `add` se procederá a registrarlos
 a través de `commit`.
 
 `git commit -m "<mensaje_commit>"`
@@ -73,7 +73,7 @@ habrá que resolverlos o bien de forma manual o por medio de alguna herramienta.
 
 `git mergetool`
 
-Este comando automaticamente invoca a alguna aplicación que nos pueda asistir en el
+Este comando automáticamente invoca a alguna aplicación que nos pueda asistir en el
 proceso de resolución de conflictos. Se aconseja instalar algún programa tipo `meld`
 para que pueda seleccionarse al ejecutar `git mergetool`.
 
