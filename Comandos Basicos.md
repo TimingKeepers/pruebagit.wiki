@@ -87,3 +87,5 @@ comandos de git e incluso dan de forma gratuita un libre de 500 páginas donde s
 describen más detalladamente y si mencionan algunas características interesantes
 de GitHub. El libro lo podéis encontrar [aquí](https://git-scm.com/book/en/v2).
 
+También puedes echar un ojo a la sección de [Enlaces interesantes](Enlaces interesantes.md).
+
