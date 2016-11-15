@@ -58,6 +58,10 @@ opción `-b` la crea si no existe.
 
 `git checkout -b <nombre_nueva_rama>`
 
+**Nota:** Para crear ramas también se puede usar el comando `git branch`. Sin embargo, 
+recuerda que la creación de la rama a través de ese comando no realiza un `checkout` 
+sobre la misma por lo que tendrás que cambiar a ella de forma manual.
+
 ## Fusionar e integrar cambios en la rama principal
 
 El comando `merge` se utiliza para fusionar los cambios de dos ramas. Si por
