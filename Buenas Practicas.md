@@ -38,3 +38,7 @@ del mismo.
 
 - Utilizar el fichero .gitignore para evitar subir archivos generados
 o temporales.
+
+- Si váis a realizar operaciones *delicadas* como **merge** o **rebase**
+se recomienda crear una rama temporal que evite la posible pérdida de 
+commits.
