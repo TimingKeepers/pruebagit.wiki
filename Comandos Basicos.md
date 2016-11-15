@@ -65,6 +65,7 @@ ejemplo se quiere introducir los cambios de una rama de desarrollo en la `master
 se procederá de la siguiente forma.
 
 `git checkout master`
+
 `git merge <nombre_rama_desarrollo>`
 
 Si no hay conflictos se realizará la fusión inmediatamente y se podría hacer un
