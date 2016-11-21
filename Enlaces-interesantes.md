@@ -6,3 +6,5 @@
 
 - [Good Resources for Learning Git and GitHub](Good Resources for Learning Git and GitHub)
 
+- [Git interactive tutorial](http://learngitbranching.js.org/)
+
